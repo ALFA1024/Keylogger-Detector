@@ -1,0 +1,23 @@
+// Configuration file for Keylogger Detector
+// Modify these values to adjust detection sensitivity
+{
+    "Detection": {
+        "SuspicionThreshold": 0.70,
+        "WindowSize": 100,
+        "MinTimingVariance": 10,
+        "MaxHumanTypingSpeed": 30,
+        "ControlKeyThreshold": 0.40,
+        "ZeroDelayThreshold": 0.10
+    },
+    "Logging": {
+        "Enabled": true,
+        "LogDirectory": "%APPDATA%\\KeyloggerDetector\\Logs",
+        "AutoSaveInterval": 500,
+        "MaxLogAgeDays": 7
+    },
+    "UI": {
+        "RecentActivityMaxItems": 50,
+        "AlertBoxMaxItems": 100,
+        "AutoRefreshInterval": 100
+    }
+}
